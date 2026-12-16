@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mac Remote">
+<meta name="theme-color" content="#0e0f12">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>Mac Remote</title>
+</head>
+<body>
+<div id="app">
+  <header>
+    <span id="status" class="dot" title="ligação"></span>
+    <nav>
+      <button class="tab active" data-view="pad">Trackpad</button>
+      <button class="tab" data-view="actions">Ações</button>
+    </nav>
+    <button id="btn-settings" class="icon-btn" aria-label="Definições">⚙︎</button>
+  </header>
+
+  <main>
+    <section id="view-pad" class="view active">
+      <div id="pad">
+        <div id="pad-hint">1 dedo: mover · toque: clique<br>2 dedos: scroll · toque com 2: clique direito<br>manter premido e mover: arrastar</div>
+      </div>
+      <div id="mouse-buttons">
+        <button id="btn-left">Clique</button>
+        <button id="btn-kbd" aria-label="Teclado">⌨︎</button>
+        <button id="btn-right">Direito</button>
+      </div>
+    </section>
+
+    <section id="view-actions" class="view">
+      <div id="actions"></div>
+    </section>
+  </main>
+
+  <div id="keybar" hidden>
+    <div class="row">
+      <button class="mod" data-mod="cmd">⌘</button>
+      <button class="mod" data-mod="alt">⌥</button>
+      <button class="mod" data-mod="ctrl">⌃</button>
+      <button class="mod" data-mod="shift">⇧</button>
+      <button class="k" data-key="escape">esc</button>
+      <button class="k" data-key="tab">⇥</button>
+      <button class="k" data-key="backspace">⌫</button>
+      <button class="k" data-key="return">⏎</button>
+    </div>
+    <div class="row">
+      <button class="k" data-key="left">←</button>
+      <button class="k" data-key="up">↑</button>
+      <button class="k" data-key="down">↓</button>
+      <button class="k" data-key="right">→</button>
+      <button class="k" data-combo="cmd+c">⌘C</button>
+      <button class="k" data-combo="cmd+v">⌘V</button>
+      <button class="k" data-combo="cmd+z">⌘Z</button>
+      <button id="btn-kbd-close" class="k">✕</button>
+    </div>
+  </div>
+
+  <input id="kbd-input" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="enter" aria-label="teclado">
+
+  <dialog id="settings">
+    <form method="dialog">
+      <h2>Definições</h2>
+      <label>Sensibilidade <input id="set-sens" type="range" min="0.5" max="4" step="0.1"></label>
+      <label>Aceleração <input id="set-accel" type="range" min="0" max="3" step="0.1"></label>
+      <label>Velocidade do scroll <input id="set-scroll" type="range" min="0.3" max="4" step="0.1"></label>
+      <label class="check"><input id="set-invert" type="checkbox"> Inverter scroll</label>
+      <label class="check"><input id="set-inertia" type="checkbox"> Inércia no scroll</label>
+      <label>Token <input id="set-token" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+      <button value="ok" class="primary">Fechar</button>
+    </form>
+  </dialog>
+
+  <div id="toast" hidden></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "port": 8765,
+  "actions": [
+    {"id": "prev",       "group": "Média",   "label": "Anterior",     "icon": "⏮", "type": "media", "value": "previous"},
+    {"id": "playpause",  "group": "Média",   "label": "Play/Pausa",   "icon": "⏯", "type": "media", "value": "play_pause"},
+    {"id": "next",       "group": "Média",   "label": "Seguinte",     "icon": "⏭", "type": "media", "value": "next"},
+    {"id": "voldown",    "group": "Média",   "label": "Vol −",        "icon": "🔉", "type": "media", "value": "volume_down", "repeat": true},
+    {"id": "mute",       "group": "Média",   "label": "Silêncio",     "icon": "🔇", "type": "media", "value": "mute"},
+    {"id": "volup",      "group": "Média",   "label": "Vol +",        "icon": "🔊", "type": "media", "value": "volume_up", "repeat": true},
+    {"id": "bridown",    "group": "Média",   "label": "Brilho −",     "icon": "🔅", "type": "media", "value": "brightness_down", "repeat": true},
+    {"id": "briup",      "group": "Média",   "label": "Brilho +",     "icon": "🔆", "type": "media", "value": "brightness_up", "repeat": true},
+
+    {"id": "spotlight",  "group": "Sistema", "label": "Spotlight",    "icon": "🔍", "type": "keys",  "value": "cmd+space"},
+    {"id": "mission",    "group": "Sistema", "label": "Mission Ctrl", "icon": "🪟", "type": "keys",  "value": "ctrl+up"},
+    {"id": "appswitch",  "group": "Sistema", "label": "Trocar app",   "icon": "🔀", "type": "keys",  "value": "cmd+tab"},
+    {"id": "desktop_l",  "group": "Sistema", "label": "Espaço ←",     "icon": "⬅️", "type": "keys",  "value": "ctrl+left"},
+    {"id": "desktop_r",  "group": "Sistema", "label": "Espaço →",     "icon": "➡️", "type": "keys",  "value": "ctrl+right"},
+    {"id": "closewin",   "group": "Sistema", "label": "Fechar janela","icon": "✖️", "type": "keys",  "value": "cmd+w"},
+    {"id": "quitapp",    "group": "Sistema", "label": "Sair da app",  "icon": "⏏️", "type": "keys",  "value": "cmd+q", "confirm": true},
+    {"id": "screenshot", "group": "Sistema", "label": "Captura",      "icon": "📸", "type": "keys",  "value": "cmd+shift+3"},
+    {"id": "lock",       "group": "Sistema", "label": "Bloquear",     "icon": "🔒", "type": "keys",  "value": "ctrl+cmd+q", "confirm": true},
+    {"id": "displayoff", "group": "Sistema", "label": "Apagar ecrã",  "icon": "🌙", "type": "shell", "value": "pmset displaysleepnow"},
+    {"id": "sleep",      "group": "Sistema", "label": "Suspender",    "icon": "💤", "type": "shell", "value": "pmset sleepnow", "confirm": true},
+
+    {"id": "safari",     "group": "Apps",    "label": "Safari",       "icon": "🧭", "type": "open_app", "value": "Safari"},
+    {"id": "finder",     "group": "Apps",    "label": "Finder",       "icon": "📁", "type": "open_app", "value": "Finder"},
+    {"id": "music",      "group": "Apps",    "label": "Música",       "icon": "🎵", "type": "open_app", "value": "Music"},
+    {"id": "terminal",   "group": "Apps",    "label": "Terminal",     "icon": "⌨️", "type": "open_app", "value": "Terminal"},
+    {"id": "youtube",    "group": "Apps",    "label": "YouTube",      "icon": "▶️", "type": "url",      "value": "https://youtube.com"}
+  ]
+}
