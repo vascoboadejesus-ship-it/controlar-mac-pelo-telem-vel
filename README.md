@@ -1,5 +1,12 @@
 # Mac Remote
 
+> **Acesso total ao Mac (ecrã completo) de qualquer computador ou do iPhone:** corre `./setup-mac.sh` no Mac.
+> O script configura a energia, o SSH e as atualizações, instala o Tailscale e o RustDesk (se tiveres Homebrew) e
+> diz-te o que falta fazer à mão. Depois ligas-te com o **RustDesk** (Linux, Windows, iPhone) ao IP Tailscale do Mac.
+> `./setup-mac.sh --check` só verifica, sem mudar nada.
+>
+> A app abaixo (trackpad, teclado e ações) é um complemento leve para o iPhone.
+
 Controla o Mac a partir do iPhone (trackpad, teclado e ações rápidas) através da tua rede **Tailscale**.
 
 ```
